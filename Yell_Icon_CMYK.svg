@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="387.38666"
+   height="387.38666"
+   viewBox="0 0 387.38666 387.38666"
+   sodipodi:docname="Yell_Icon_CMYK.eps"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="387.38666"
+       height="387.38666"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <g
+       id="group-R5">
+      <path
+         id="path2"
+         d="M 2905.38,264.121 C 2905.38,118.859 2786.52,0 2641.25,0 H 264.125 C 118.852,0 0,118.859 0,264.121 V 2641.25 c 0,145.27 118.852,264.13 264.125,264.13 H 2641.25 c 145.27,0 264.13,-118.86 264.13,-264.13 V 264.121"
+         style="fill:#fee807;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(0.13333333,0,0,-0.13333333,0,387.38667)" />
+      <path
+         id="path3"
+         d="m 1205.32,1996.79 c -22.97,-1.72 -31.76,-9.97 -51.74,-40.54 -133.2,-203.32 -508.252,-778.31 -568.213,-873.91 -49.762,-79.52 -68.89,-143.34 -52.91,-206.59 13.582,-59.121 59.398,-100.391 131.336,-116 18.195,-1.891 35.723,3.48 47.828,18.672 97.125,119.93 641.669,850.618 743.669,987.598 13.91,18.63 10.5,26.32 2.74,42.14 -18.89,38.44 -89.86,116.46 -146.25,153.13 -37.72,24.5 -74.58,35.84 -100,35.84 -2.27,0 -4.41,-0.15 -6.46,-0.34"
+         style="fill:#120b11;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(0.13333333,0,0,-0.13333333,0,387.38667)" />
+      <path
+         id="path4"
+         d="M 2450.37,808.199 C 2336.88,1051.42 1786.56,2186.97 1667.4,2448.57 c -61.51,135.02 -125.93,303.72 -183.18,456.81 H 799.648 c 9.997,-231.17 13.11,-347.99 -24.007,-457.27 -65.524,-192 -277.93,-393.38 -424.856,-549.08 -50.664,-53.47 155.285,-197.92 373.301,-27.21 79.074,62.08 204.023,184.43 305.494,263.83 45.85,36.23 105.18,53.18 165.64,44.21 83.79,-12.16 141.31,-50.83 200,-121.23 59.5,-71.27 115.73,-167.86 192.41,-293.22 144.65,-236.56 307.22,-504.23 481.44,-780.89 88.59,-140.77 206.68,-199.731 368.45,-195.809 15.69,0.391 17.86,9.238 12.85,19.488"
+         style="fill:#120b11;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(0.13333333,0,0,-0.13333333,0,387.38667)" />
+      <path
+         id="path5"
+         d="m 262.441,525.75 0.043,-3.73 C 263.5,381.18 380.43,264.328 521.25,263.309 c 0,0 1855.8,-1 1856.44,-1 144.41,0 262.5,118.882 263.53,259.703 l 0.04,3.738 H 262.441"
+         style="fill:#120b11;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(0.13333333,0,0,-0.13333333,0,387.38667)" />
+    </g>
+  </g>
+</svg>
